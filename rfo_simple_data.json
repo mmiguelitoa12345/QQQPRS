@@ -1,0 +1,20 @@
+{
+    "free_agency_open": true,
+    "user_recommend_count": {},
+    "contracts_data": {
+        "836287966111465484": {
+            "contract_id": "6019782558231",
+            "team": "Flamengo",
+            "position": "St",
+            "role": "Sla",
+            "contractor": "1505232675328364605"
+        },
+        "1505232675328364605": {
+            "contract_id": "6532419641854",
+            "team": "São Paulo",
+            "position": "st",
+            "role": "b",
+            "contractor": "1505232675328364605"
+        }
+    }
+}
